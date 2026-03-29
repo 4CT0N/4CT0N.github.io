@@ -1,0 +1,168 @@
+{
+  "profile": {
+    "fullName": "Adam Kowalski",
+    "jobTitle": "IT Support Specialist / Helpdesk / IT Administrator",
+    "introduction": "Experienced IT professional with a strong background in end-user support, system administration, and network infrastructure. I resolve issues efficiently, maintain stable environments, and help organisations run smoothly.",
+    "profileImage": ""
+  },
+  "about": {
+    "summary": "I am a hands-on IT specialist with over 5 years of experience in helpdesk support, system administration, and network maintenance. I have worked in fast-paced corporate environments providing 1st and 2nd line support to hundreds of users. My focus is on reliability, clear communication, and getting things done right the first time.",
+    "highlights": [
+      "Proven track record in 1st/2nd line user support across multiple locations",
+      "Skilled in Windows server and workstation administration",
+      "Experienced with Active Directory, Group Policy, and Microsoft 365 management",
+      "Comfortable working with network infrastructure: switches, routers, firewalls, VPN",
+      "Strong documentation and process improvement mindset"
+    ]
+  },
+  "skills": [
+    { "id": "s1", "name": "1st / 2nd Line Support", "category": "support", "order": 1 },
+    { "id": "s2", "name": "Incident & Request Management", "category": "support", "order": 2 },
+    { "id": "s3", "name": "Hardware Troubleshooting", "category": "support", "order": 3 },
+    { "id": "s4", "name": "Remote Desktop Support", "category": "support", "order": 4 },
+    { "id": "s5", "name": "User Onboarding / Offboarding", "category": "support", "order": 5 },
+    { "id": "s6", "name": "Ticketing Systems (Jira, ServiceNow)", "category": "support", "order": 6 },
+    { "id": "s7", "name": "Active Directory & Group Policy", "category": "administration", "order": 1 },
+    { "id": "s8", "name": "Windows Server Administration", "category": "administration", "order": 2 },
+    { "id": "s9", "name": "Microsoft 365 Administration", "category": "administration", "order": 3 },
+    { "id": "s10", "name": "Backup & Recovery", "category": "administration", "order": 4 },
+    { "id": "s11", "name": "Patch Management", "category": "administration", "order": 5 },
+    { "id": "s12", "name": "Print Server Management", "category": "administration", "order": 6 },
+    { "id": "s13", "name": "TCP/IP, DNS, DHCP", "category": "networking", "order": 1 },
+    { "id": "s14", "name": "VPN Configuration", "category": "networking", "order": 2 },
+    { "id": "s15", "name": "Switch & Router Configuration", "category": "networking", "order": 3 },
+    { "id": "s16", "name": "Firewall Management", "category": "networking", "order": 4 },
+    { "id": "s17", "name": "Network Monitoring", "category": "networking", "order": 5 },
+    { "id": "s18", "name": "Cabling & Infrastructure", "category": "networking", "order": 6 }
+  ],
+  "technologies": [
+    { "id": "t1", "name": "Windows 10 / 11", "category": "OS", "order": 1 },
+    { "id": "t2", "name": "Windows Server 2016–2022", "category": "OS", "order": 2 },
+    { "id": "t3", "name": "Active Directory", "category": "Microsoft", "order": 3 },
+    { "id": "t4", "name": "Microsoft 365", "category": "Microsoft", "order": 4 },
+    { "id": "t5", "name": "Exchange Online", "category": "Microsoft", "order": 5 },
+    { "id": "t6", "name": "Azure AD / Entra ID", "category": "Microsoft", "order": 6 },
+    { "id": "t7", "name": "Group Policy (GPO)", "category": "Microsoft", "order": 7 },
+    { "id": "t8", "name": "PowerShell", "category": "Tools", "order": 8 },
+    { "id": "t9", "name": "TCP/IP", "category": "Networking", "order": 9 },
+    { "id": "t10", "name": "DHCP", "category": "Networking", "order": 10 },
+    { "id": "t11", "name": "DNS", "category": "Networking", "order": 11 },
+    { "id": "t12", "name": "VPN (IPsec, SSL)", "category": "Networking", "order": 12 },
+    { "id": "t13", "name": "Cisco / HP Switches", "category": "Networking", "order": 13 },
+    { "id": "t14", "name": "Jira / ServiceNow", "category": "Tools", "order": 14 },
+    { "id": "t15", "name": "SCCM / Intune", "category": "Tools", "order": 15 },
+    { "id": "t16", "name": "Veeam Backup", "category": "Tools", "order": 16 },
+    { "id": "t17", "name": "VMware / Hyper-V", "category": "Virtualisation", "order": 17 },
+    { "id": "t18", "name": "Zabbix / PRTG", "category": "Monitoring", "order": 18 }
+  ],
+  "experience": [
+    {
+      "id": "e1",
+      "role": "IT Support Specialist (Onsite)",
+      "company": "TechCorp Solutions",
+      "period": "2022 – Present",
+      "responsibilities": [
+        "Provide onsite 1st/2nd line support for 300+ users across two office locations",
+        "Manage Active Directory accounts, group policies, and access permissions",
+        "Administer Microsoft 365 tenant including Exchange, Teams, and SharePoint",
+        "Handle hardware lifecycle: procurement, deployment, repair, and decommission",
+        "Maintain network infrastructure including switches, access points, and patch panels",
+        "Document procedures and maintain internal knowledge base"
+      ],
+      "order": 1
+    },
+    {
+      "id": "e2",
+      "role": "Helpdesk Technician",
+      "company": "DataNet Services",
+      "period": "2020 – 2022",
+      "responsibilities": [
+        "Resolved 30+ tickets daily via phone, email, and remote desktop",
+        "Performed Windows workstation imaging and deployment using SCCM",
+        "Managed user accounts and mailboxes in Active Directory and Exchange",
+        "Configured VPN connections and troubleshot network connectivity issues",
+        "Assisted with server room maintenance and hardware inventory"
+      ],
+      "order": 2
+    },
+    {
+      "id": "e3",
+      "role": "Junior IT Administrator",
+      "company": "LocalBiz Group",
+      "period": "2019 – 2020",
+      "responsibilities": [
+        "Administered Windows Server environment for a 50-user office",
+        "Set up and maintained backup solutions using Veeam",
+        "Managed print servers and network file shares",
+        "Assisted with office relocation including network infrastructure setup"
+      ],
+      "order": 3
+    }
+  ],
+  "achievements": [
+    {
+      "id": "a1",
+      "title": "Workstation Deployment Project",
+      "description": "Led the deployment of 150 new workstations across two office sites, including imaging, configuration, data migration, and user handover — completed on schedule with zero critical issues.",
+      "order": 1
+    },
+    {
+      "id": "a2",
+      "title": "Network Infrastructure Upgrade",
+      "description": "Participated in upgrading office network infrastructure: replaced legacy switches, recabled server room, and improved network segmentation, reducing downtime by 40%.",
+      "order": 2
+    },
+    {
+      "id": "a3",
+      "title": "Helpdesk Process Improvement",
+      "description": "Redesigned the ticket categorisation system and created a self-service knowledge base, reducing repeat tickets by 25% and improving average resolution time.",
+      "order": 3
+    },
+    {
+      "id": "a4",
+      "title": "User Onboarding Automation",
+      "description": "Developed PowerShell scripts to automate new user account creation, mailbox provisioning, and group membership assignment — reducing onboarding time from 2 hours to 15 minutes.",
+      "order": 4
+    },
+    {
+      "id": "a5",
+      "title": "Incident Response & Recovery",
+      "description": "Successfully managed critical server outage recovery, coordinating with vendors and restoring services within SLA. Documented the incident and implemented preventive monitoring.",
+      "order": 5
+    }
+  ],
+  "certificates": [
+    {
+      "id": "c1",
+      "name": "CompTIA A+",
+      "issuer": "CompTIA",
+      "date": "2020",
+      "url": "",
+      "order": 1
+    },
+    {
+      "id": "c2",
+      "name": "Microsoft 365 Certified: Modern Desktop Administrator",
+      "issuer": "Microsoft",
+      "date": "2021",
+      "url": "",
+      "order": 2
+    },
+    {
+      "id": "c3",
+      "name": "ITIL 4 Foundation",
+      "issuer": "PeopleCert",
+      "date": "2022",
+      "url": "",
+      "order": 3
+    }
+  ],
+  "contact": {
+    "email": "adam.kowalski@example.com",
+    "phone": "+48 123 456 789",
+    "linkedIn": "https://linkedin.com/in/adamkowalski",
+    "github": "https://github.com/adamkowalski",
+    "cvUrl": "",
+    "location": "Warsaw, Poland"
+  }
+}
